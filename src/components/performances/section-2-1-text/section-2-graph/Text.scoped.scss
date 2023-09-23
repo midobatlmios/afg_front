@@ -1,0 +1,86 @@
+@import '../../../common/variables';
+
+.section-texte {
+  height: unset;
+  display: flex;
+  flex-direction: column;
+  background-color: #282e49;
+  align-items: center;
+  justify-content: center;
+}
+@media only screen and (min-width: $widthMobile) {
+  .section-texte {
+    height: calc(100vh + 14.7222vh);
+  }
+}
+
+.section-texte-container {
+  margin-top: 30px;
+  position: relative;
+  text-align: left;
+  width: 90%;
+  margin-bottom: 20px;
+}
+
+@media only screen and (min-width: $widthMobile) {
+  .section-texte-container {
+    margin-top: unset;
+    position: relative;
+    text-align: left;
+    width: 70%;
+    margin-bottom: unset;
+  }
+}
+
+.titre-doree {
+  font: normal normal 300 30px Montserrat;
+  color: #c1a367;
+  margin-bottom: 15px;
+}
+
+@media only screen and (min-width: $widthMobile) {
+  .titre-doree {
+    font: normal normal 300 calc(20px + 0.7vw) Montserrat;
+  }
+}
+
+
+.text-blanc {
+  font: normal normal 300 20px Montserrat;
+  color: #FFFFFF;
+  margin-bottom: 15px;
+  text-align: justify
+}
+
+@media only screen and (min-width: $widthMobile) {
+  .text-blanc {
+    font: normal normal 300 calc(10px + 0.7vw) Montserrat;
+  }
+}
+
+.text-gris {
+  font: normal normal 300 15px Montserrat;
+  color: #FFFFFF;
+  margin-bottom: 15px;
+  text-align: justify
+}
+
+@media only screen and (min-width: $widthMobile) {
+  .text-gris {
+    font: normal normal 300 calc(5px + 0.7vw) Montserrat;
+  }
+}
+
+.en-savoir {
+  font: normal normal 200 15px Montserrat;
+  color: #FFFFFF;
+  margin-bottom: 15px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media only screen and (min-width: $widthMobile) {
+  .en-savoir {
+    font: normal normal 200 calc(5px + 0.7vw) Montserrat;
+  }
+}
